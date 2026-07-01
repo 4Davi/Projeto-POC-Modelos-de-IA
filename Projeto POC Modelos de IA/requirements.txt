@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+scikit-learn
+pandas
+numpy
+joblib
+# python -m uvicorn api:app --reload
+# http://127.0.0.1:8000/docs
